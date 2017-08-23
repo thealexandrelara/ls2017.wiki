@@ -12,4 +12,14 @@ find *.java -type f -exec wc -l {} + | sort -rn
 
 **c) Assumindo que todos os arquivos de teste possuem o sufixo Test.java, contar quantos desses arquivos estão presentes em um dado diretório.**
 
-Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main.
+Caso deseja apenas no diretório indicado: 
+
+find <caminho_do_diretorio> -maxdepth 1 -name "*Test.java" | wc -l
+
+Caso deseja procurar no diretório indicado e nos subdiretórios dele: 
+
+find <caminho_do_diretorio> -name "*Test.java" | wc -l
+
+**d) Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main.**
+
+grep -r --include=*.java "main" ./
