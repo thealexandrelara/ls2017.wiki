@@ -1,0 +1,1 @@
+Wiki do repositório de Leitura de Software 2017.2
