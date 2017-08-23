@@ -53,6 +53,6 @@
 	arquivo teste.txt é alterado
 	git add -u
 	git commit -m “Alteração no arquivo teste.txt”
-git checkout master 
+        git checkout master 
 	git merge develop
 	git merge develop2
