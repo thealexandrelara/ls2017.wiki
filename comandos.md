@@ -28,7 +28,7 @@ Caso deseja procurar no diretório indicado e nos subdiretórios dele:
 
 ## **ATIVIDADE SUPERVISIONADA**
 
-**(i) qual a função do comando history**
+**(i) qual a função do comando history?**
 
 O comando **history** serve para exibir o histórico de comandos executados pelo bash. Evita a necessidade de ficar digitando novamente os comandos que o usuário deseja executar repetidas vezes.
 
@@ -38,3 +38,10 @@ Utilizando o comando `man` seguido do nome do comando, exemplo:
 
 `_man history_`
 
+**(iii) qual a função do utilitário ou comando rsync?**
+
+O `rsync` é um comando utilizado para cópia e sincronização de arquivos e diretórios no Linux remotamente e localmente. Ele permite a realização de backups, espelhamentos de computadores, sincronização de arquivos e diretórios, etc.
+
+**(iv) qual o comando para acompanhar as mudanças em um arquivo de texto, por exemplo, um arquivo de log?**
+
+`tail -f <nome_do_arquivo>`
