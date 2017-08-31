@@ -23,38 +23,77 @@ Tenho conhecimento de 20 dos produtos contidos na figura.
 10. Prometheus - Ferramenta de código aberto de alerta e monitoramento de sistemas com um modelo de dados multidimensional, uma linguagem de busca flexível.
 
 **d) Crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante:**
+**e) para cada um dos tópicos “maiores” (identificados no item acima), acrescente as subdivisões, quando houver, por exemplo, para o tópico “maior” Runtime, acrescente a subdivisão “Cloud-Native Storage”, “Container Runtime” e “Cloud-Native Network”**
+**f) para cada uma das subdivisões identificadas acima, ou tópico “maior” quando este não possuir subdivisão, identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente (crie em sua mente um projeto de desenvolvimento de software caso não já possua um);**
 
 ## App Definition & Development
 ### Database & Data Warehouse
+MongoDB
+
 ### Streaming
+Amazon Kinesis
+
 ### SCM
+Github
+
 ### Registry Services
+Amazon ECR
+
 ### Application Definition
+Apache Brooklyn
 
 ## Orchestration & Management
 ### Scheduling & Orchestration
+Amazon ECR
+
 ### Coordination & Service Discovery
+SmartStack
+
 ### Service Management
+Linkerd
 
 ## Runtime
 ### Cloud-Native Storage
+Datera
+
 ### Container Runtime
+Containerd
+
 ### Cloud-Native Network
+CNI
 
 ## Provisioning
 ### Bare Metal
+OpenStack
+
 ### Infr. Automation
+Cloudify
+
 ### Host Management / Tooling
+Ansible
+
 ### CI/CD
+Jenkins
+
 ### CI/CD Security
+Clair
 
 ## Public Cloud
+Digital Ocean
 
 ## Platforms
 ### PaaS/Container Service
+Heroku
+
 ### Serverless/Event-based
+Firebase
 
 ## Observability & Analysis
 ### Monitoring
+Prometheus
+
 ### Logging
+Fluentd
+
 ### Tracing
+Opentracing
