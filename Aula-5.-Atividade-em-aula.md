@@ -28,72 +28,72 @@ Tenho conhecimento de 20 dos produtos contidos na figura.
 
 ## App Definition & Development
 ### Database & Data Warehouse
-MongoDB
+- MongoDB
 
 ### Streaming
-Amazon Kinesis
+- Amazon Kinesis
 
 ### SCM
-Github
+- Github
 
 ### Registry Services
-Amazon ECR
+- Amazon ECR
 
 ### Application Definition
-Apache Brooklyn
+- Apache Brooklyn
 
 ## Orchestration & Management
 ### Scheduling & Orchestration
-Amazon ECR
+- Amazon ECR
 
 ### Coordination & Service Discovery
-SmartStack
+- SmartStack
 
 ### Service Management
-Linkerd
+- Linkerd
 
 ## Runtime
 ### Cloud-Native Storage
-Datera
+- Datera
 
 ### Container Runtime
-Containerd
+- Containerd
 
 ### Cloud-Native Network
-CNI
+- CNI
 
 ## Provisioning
 ### Bare Metal
-OpenStack
+- OpenStack
 
 ### Infr. Automation
-Cloudify
+- Cloudify
 
 ### Host Management / Tooling
-Ansible
+- Ansible
 
 ### CI/CD
-Jenkins
+- Jenkins
 
 ### CI/CD Security
-Clair
+- Clair
 
 ## Public Cloud
-Digital Ocean
+- Digital Ocean
 
 ## Platforms
 ### PaaS/Container Service
-Heroku
+- Heroku
 
 ### Serverless/Event-based
-Firebase
+- Firebase
 
 ## Observability & Analysis
 ### Monitoring
-Prometheus
+- Prometheus
 
 ### Logging
-Fluentd
+- Fluentd
 
 ### Tracing
-Opentracing
+- Opentracing
