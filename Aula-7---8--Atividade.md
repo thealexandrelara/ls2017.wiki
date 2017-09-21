@@ -1,5 +1,5 @@
 # Descrição
-Atividade referente à aula 7.
+Atividade referente à aula 7 e a aula 8 baseando-se no radar criado pela empresa Thoughtworks e definido no link:  https://www.thoughtworks.com/radar.
 
 # Lista de tecnologias desconhecidas/não entendidas
 
