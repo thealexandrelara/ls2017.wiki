@@ -25,3 +25,8 @@ Recebe e mostra thread dumps para um entendimento instantâneo do que está ocor
 ## Head dumps
 O VisualVM cria e visualiza snapshots de memória .hprof criado sob demanda ou um OutOfMemoryError para ajudar a descobrir uso ineficiente do heap e debuggar vazamentos de memória.
 
+## Core dumps
+É possível ler informações básicas sobre processos Java que crasharam e do seu ambiente de um core dump assim como extrar e abrir thread e heap dumps.
+
+## Analizar Aplicações Offline
+É possível salvar as configurações da aplicação e o ambiente de tempo de execução juntos com todos os thread dumps, head dumps e snapshots do profile em um único snapshot da aplicação que pode posteriormente ser processado offline.
