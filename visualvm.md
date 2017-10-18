@@ -30,3 +30,19 @@ O VisualVM cria e visualiza snapshots de memória .hprof criado sob demanda ou u
 
 ## Analizar Aplicações Offline
 É possível salvar as configurações da aplicação e o ambiente de tempo de execução juntos com todos os thread dumps, head dumps e snapshots do profile em um único snapshot da aplicação que pode posteriormente ser processado offline.
+
+# Imagens da Utilização do VisualVM
+
+![](https://github.com/thealexandrelara/ls2017/blob/master/images/visual-vm-1.png)
+
+![](https://github.com/thealexandrelara/ls2017/blob/master/images/visual-vm-2.png)
+
+![](https://github.com/thealexandrelara/ls2017/blob/master/images/visual-vm-3.png)
+
+![](https://github.com/thealexandrelara/ls2017/blob/master/images/visual-vm-4.png)
+
+![](https://github.com/thealexandrelara/ls2017/blob/master/images/visual-vm-5.png)
+
+![](https://github.com/thealexandrelara/ls2017/blob/master/images/visual-vm-6.png)
+
+![](https://github.com/thealexandrelara/ls2017/blob/master/images/visual-vm-7.png)
